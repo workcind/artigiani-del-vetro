@@ -6,6 +6,7 @@ export interface Service {
   id: string;
   title: string;
   description: string;
+  advantages: string; // Testo descrittivo sui vantaggi
   icon: React.ReactNode;
   image: string;
   slug: string;
@@ -39,10 +40,10 @@ export interface PriceItem {
   price: number;
   unit: 'mq' | 'fixed';
   category: string;
-  glass_type: string; // Nuova specifica tecnica del vetro
-  min_billing?: number; // Minimo mq fatturabili (es. 0.50)
-  difficulty_multiplier?: number; // Moltiplicatore per installazioni complesse
-  seo_description: string; // Descrizione ottimizzata
+  glass_type: string; 
+  min_billing?: number; 
+  difficulty_multiplier?: number; 
+  seo_description: string; 
 }
 
 export interface QuoteRequest {

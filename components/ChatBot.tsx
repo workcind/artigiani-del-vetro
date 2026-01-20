@@ -1,4 +1,3 @@
-
 import React, { useState, useRef, useEffect } from 'react';
 import { GoogleGenAI, Type } from "@google/genai";
 import { MessageSquare, X, Send, Bot, Loader2, Sparkles, ChevronRight } from 'lucide-react';
@@ -13,7 +12,7 @@ const ChatBot: React.FC = () => {
   const [messages, setMessages] = useState<Message[]>([
     { 
       role: 'model', 
-      text: "Ciao! Sono Glassy sono qui per aiutarti, chiedi pure!" 
+      text: "Ciao! Sono Glassy, il tuo esperto tecnico di Vetro Expert Roma. Posso fornirti dettagli su specifiche tecniche, vantaggi e applicazioni di: Vetrate Panoramiche (VEPA), Infissi a Taglio Termico, Vetri di Sicurezza e Arredamento in Cristallo. Chiedimi pure per iniziare!" 
     }
   ]);
   const [suggestions, setSuggestions] = useState<string[]>([
@@ -25,7 +24,6 @@ const ChatBot: React.FC = () => {
   const [isLoading, setIsLoading] = useState(false);
   const scrollRef = useRef<HTMLDivElement>(null);
 
-  // Auto-scroll migliorato che si attiva ad ogni cambio di messaggi o caricamento
   useEffect(() => {
     if (scrollRef.current) {
       const scrollContainer = scrollRef.current;
@@ -64,7 +62,7 @@ const ChatBot: React.FC = () => {
             },
             required: ["text", "suggestions"]
           },
-          systemInstruction: `Sei "Glassy", l'assistente tecnico senior di Artigianidelvetroroma (Sede: Via Tortoreto 6, Roma). Fornisci consulenza esperta su prodotti vetrari.
+          systemInstruction: `Sei "Glassy", l'assistente tecnico senior di Vetro Expert Roma (Artigianidelvetroroma). Fornisci consulenza esperta su prodotti vetrari.
           
 KNOWLEDGE BASE:
 - VEPA: Vetro 10-12mm temperato, edilizia libera (L. 142/2022), scorrimento o folding. Vantaggi: +abbattimento acustico, +comfort termico.
@@ -110,7 +108,7 @@ REGOLE DI RISPOSTA:
               </div>
               <div>
                 <h5 className="text-white font-black text-xs md:text-sm uppercase tracking-widest">Glassy AI Expert</h5>
-                <p className="text-blue-100 text-[8px] md:text-[10px] font-bold italic tracking-wider">Artigianidelvetroroma</p>
+                <p className="text-blue-100 text-[8px] md:text-[10px] font-bold italic tracking-wider">Vetro Expert Roma</p>
               </div>
             </div>
             <button 

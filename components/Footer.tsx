@@ -14,7 +14,7 @@ const Footer: React.FC = () => {
               ARTIGIANI <span className="text-blue-500">VETRO</span>
             </h3>
             <p className="text-slate-400">
-              Artigianidelvetroroma: il tuo punto di riferimento a Roma Est per ogni esigenza legata alla produzione e installazione del vetro. Eccellenza artigiana al servizio della tua casa.
+              Artigianidelvetroroma: specialisti nella produzione e installazione di sistemi vetrari d'eccellenza. Operiamo con rigore artigianale nei quartieri più esclusivi di Roma Centro e aree limitrofe.
             </p>
             <div className="flex gap-4">
               <a href="#" className="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center hover:bg-blue-600 transition-colors">
@@ -40,16 +40,16 @@ const Footer: React.FC = () => {
 
           {/* Locations */}
           <div className="space-y-6">
-            <h4 className="font-display font-bold text-lg text-white">Dove Operiamo</h4>
+            <h4 className="font-display font-bold text-lg text-white">Quartieri Serviti</h4>
             <div className="flex flex-wrap gap-2">
               {DISTRICTS.map(city => (
-                <span key={city} className="text-xs px-2 py-1 bg-slate-800 rounded-md hover:bg-slate-700 cursor-default">
+                <span key={city} className="text-[10px] px-2 py-1 bg-slate-800 rounded-md hover:bg-slate-700 cursor-default font-medium uppercase tracking-wider text-slate-400">
                   {city}
                 </span>
               ))}
             </div>
             <p className="text-xs text-slate-500 italic mt-4">
-              * Sede in Via Tortoreto 6. Serviamo prioritariamente Roma Centro e i quartieri entro il Grande Raccordo Anulare con installazioni certificate.
+              * Serviamo prioritariamente Roma Centro e i quartieri di pregio entro il Grande Raccordo Anulare con installazioni certificate e consulenza tecnica.
             </p>
           </div>
 
@@ -77,7 +77,7 @@ const Footer: React.FC = () => {
         </div>
 
         <div className="pt-8 border-t border-slate-800 text-center text-sm">
-          <p>&copy; {new Date().getFullYear()} Artigianidelvetroroma - Tutti i diritti riservati.</p>
+          <p>&copy; {new Date().getFullYear()} Artigianidelvetroroma - Eccellenza Artigiana a Roma Centro.</p>
           <div className="flex justify-center gap-6 mt-4 text-xs text-slate-500">
             <a href="#" className="hover:underline">Privacy Policy</a>
             <a href="#" className="hover:underline">Cookie Policy</a>
